@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Så fungerar Claude Code</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a1f2e 0%, #0d1117 100%);
+      border-bottom: 1px solid #21262d;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      background: linear-gradient(90deg, #58a6ff, #bc8cff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 16px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #8b949e;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: #161b22;
+      border: 1px solid #21262d;
+      border-radius: 12px;
+      padding: 36px;
+      margin-bottom: 28px;
+    }
+
+    .card h2 {
+      font-size: 1.4rem;
+      color: #58a6ff;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .card p {
+      color: #8b949e;
+      font-size: 1rem;
+    }
+
+    .card ul {
+      list-style: none;
+      margin-top: 14px;
+    }
+
+    .card ul li {
+      color: #8b949e;
+      padding: 6px 0;
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .card ul li::before {
+      content: "→";
+      position: absolute;
+      left: 0;
+      color: #58a6ff;
+    }
+
+    .code-block {
+      background: #0d1117;
+      border: 1px solid #21262d;
+      border-radius: 8px;
+      padding: 16px 20px;
+      font-family: "SF Mono", "Fira Code", monospace;
+      font-size: 0.9rem;
+      color: #79c0ff;
+      margin-top: 14px;
+      overflow-x: auto;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      color: #484f58;
+      font-size: 0.9rem;
+      border-top: 1px solid #21262d;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Så fungerar Claude Code</h1>
+    <p>En guide till Anthropics AI-verktyg för utvecklare — direkt i terminalen</p>
+  </header>
+
+  <main>
+
+    <div class="card">
+      <h2>Vad är Claude Code?</h2>
+      <p>
+        Claude Code är ett AI-drivet verktyg från Anthropic som körs direkt i din terminal.
+        Det förstår din kodbas, kan läsa och skriva filer, köra kommandon och hjälpa dig
+        lösa programmeringsproblem — allt i ett naturligt samtal.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Hur startar man det?</h2>
+      <p>Installera via npm och starta med ett enkelt kommando:</p>
+      <div class="code-block">
+        npm install -g @anthropic-ai/claude-code<br />
+        claude
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Vad kan Claude Code göra?</h2>
+      <ul>
+        <li>Läsa och förstå hela din kodbas</li>
+        <li>Skriva, redigera och refaktorera kod</li>
+        <li>Köra tester och fixa fel automatiskt</li>
+        <li>Söka i filer med regex och glob-mönster</li>
+        <li>Skapa pull requests och hantera git</li>
+        <li>Integrera med VS Code och JetBrains</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Varför använda det?</h2>
+      <p>
+        Istället för att kopiera kod fram och tillbaka till en chatt förstår Claude Code
+        hela ditt projekt på en gång. Det kan navigera bland filer, köra kommandon och
+        lösa komplexa problem — precis som en erfaren kollega vid din sida.
+      </p>
+    </div>
+
+  </main>
+
+  <footer>
+    Skapad med hjälp av Claude Code &mdash; Anthropic 2025
+  </footer>
+
+</body>
+</html>
